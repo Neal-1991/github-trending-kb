@@ -16,5 +16,89 @@
     "attempts": 2,
     "queued_at": "2026-10-19",
     "retry_at": "2026-12-18"
+  },
+  "bitcoin/bitcoin": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "frappe/erpnext": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "margelo/nitro-ui": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "e2e-inc/e2e": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "likec4/likec4": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "flyhero/antumi": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "Hao0321/Editkin": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "pmndrs/react-three-rapier": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "deepcoldy/botmux": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "Parcha-ai/agentrun": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "rolldown/rolldown": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
+  },
+  "rustls/rustls": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-05",
+    "retry_at": "2026-12-06"
   }
 }

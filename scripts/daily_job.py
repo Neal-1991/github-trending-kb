@@ -32,7 +32,9 @@ from config import (
     FEISHU_APP_SECRET,
     FEISHU_OPEN_ID,
     GITHUB_TOKEN,
-    LONGCAT_API_KEY,
+    PROFILE_API_KEY,
+    PROFILE_API_MODEL,
+    PROFILE_API_SOURCE,
     PROFILE_DIR,
     RAW_DIR,
     README_DIR,
@@ -144,7 +146,7 @@ def capture_stage(conn: sqlite3.Connection | None, date: str, *, refresh: bool, 
 # ---------- 阶段 2:画像 ----------
 
 def profile_new_repos(new_names: list[str], dry_run: bool, conn: sqlite3.Connection) -> dict:
-    """为新仓库补 API 元数据 + README + LongCat 画像。返回 one_liner 映射。"""
+    """为新仓库补 API 元数据、README 和画像。返回 one_liner 映射。"""
     one_liners = {}
     if not new_names:
         return one_liners
@@ -191,7 +193,7 @@ def profile_new_repos(new_names: list[str], dry_run: bool, conn: sqlite3.Connect
             conn.execute("UPDATE repos SET profile_status=? WHERE full_name=?",
                          ("no_readme" if status == "no_readme" else "pending", name))
             conn.commit()
-            print(f"  [{i}/{len(todo)}] {name}: readme={status},跳过 LongCat")
+            print(f"  [{i}/{len(todo)}] {name}: readme={status},跳过画像")
             continue
         conn.execute("UPDATE repos SET profile_status='pending' WHERE full_name=? "
                      "AND profile_status='no_readme'", (name,))
@@ -201,13 +203,13 @@ def profile_new_repos(new_names: list[str], dry_run: bool, conn: sqlite3.Connect
             "SELECT one_liner FROM profiles WHERE input_hash=?", (input_hash,)).fetchone()
         if existing_profile:
             one_liners[name] = existing_profile["one_liner"] or ""
-            print(f"  [{i}/{len(todo)}] {name}: 相同画像输入已完成,跳过 LongCat")
+            print(f"  [{i}/{len(todo)}] {name}: 相同画像输入已完成,跳过生成")
             continue
-        if LONGCAT_API_KEY:
+        if PROFILE_API_KEY and PROFILE_API_MODEL:
             p = longcat_client.profile_repo(name, meta, readme)
             if p:
-                rec = {"full_name": name, **p, "model": longcat_client.LONGCAT_MODEL,
-                       "source": "longcat-api", "generated_at": now_iso(),
+                rec = {"full_name": name, **p, "model": PROFILE_API_MODEL,
+                       "source": PROFILE_API_SOURCE, "generated_at": now_iso(),
                        "input_hash": input_hash,
                        "schema_version": longcat_client.PROFILE_SCHEMA_VERSION,
                        "prompt_version": longcat_client.PROMPT_VERSION}
@@ -216,8 +218,8 @@ def profile_new_repos(new_names: list[str], dry_run: bool, conn: sqlite3.Connect
                 conn.execute(
                     "INSERT OR REPLACE INTO profiles VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                     (name, p.get("one_liner"), p.get("purpose"), p.get("boundaries"),
-                     p.get("tech_highlights"), p.get("maturity"), longcat_client.LONGCAT_MODEL,
-                     "longcat-api", rec["generated_at"], input_hash,
+                     p.get("tech_highlights"), p.get("maturity"), PROFILE_API_MODEL,
+                     PROFILE_API_SOURCE, rec["generated_at"], input_hash,
                      longcat_client.PROFILE_SCHEMA_VERSION, longcat_client.PROMPT_VERSION))
                 conn.execute("UPDATE repos SET profile_status='done' WHERE full_name=?", (name,))
                 conn.commit()

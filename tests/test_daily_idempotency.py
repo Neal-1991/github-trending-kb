@@ -38,7 +38,7 @@ def no_network(monkeypatch):
         "build_weekly_blocks": staticmethod(lambda *a, **k: []),
         "DocScopeError": __import__("scripts.feishu_doc", fromlist=["DocScopeError"]).DocScopeError,
     }))
-    monkeypatch.setattr(daily_job, "LONGCAT_API_KEY", "")
+    monkeypatch.setattr(daily_job, "PROFILE_API_KEY", "")
     monkeypatch.setattr(daily_job, "GITHUB_TOKEN", "")
     monkeypatch.setattr(daily_job, "FEISHU_APP_ID", "")
     monkeypatch.setattr(daily_job, "FEISHU_APP_SECRET", "")

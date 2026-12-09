@@ -88,7 +88,8 @@ python scripts/audit_data.py
 | 变量 | 用途 | 缺失时的降级行为 |
 |---|---|---|
 | `GITHUB_TOKEN` | 元数据补全、README 抓取备援 | 历史仓库元数据不全,新项目画像质量下降 |
-| `LONGCAT_API_KEY` | 每日新项目的 AI 画像(LongCat,OpenAI 兼容) | 推送无一句话点评,画像留空 |
+| `PROFILE_API_BASE_URL`、`PROFILE_API_MODEL`、`PROFILE_API_KEY` | 自定义 OpenAI 兼容画像接口。Base URL 含版本路径，例如 `/ai2/v1`，程序追加 `/chat/completions` | Base URL 留空时使用 LongCat 配置 |
+| `LONGCAT_API_KEY` | LongCat 的画像密钥 | 推送无一句话点评,画像留空 |
 | `LONGCAT_MODEL` | 默认 `LongCat-2.5-Preview`(可选 `LongCat-2.0`) | — |
 | `FEISHU_WEBHOOK` | 飞书群机器人推送 | 回退自建应用;都未配置则本地预览 |
 | `FEISHU_APP_ID/SECRET/OPEN_ID/CHAT_ID` | 自建应用通道(可发云文档) | 缺云文档权限时自动降级为摘要卡片 |
@@ -135,8 +136,9 @@ python scripts/audit_data.py
 ## 部署每日任务(GitHub Actions)
 
 1. 新建 GitHub 仓库,推送本项目;
-2. 仓库 Settings → Secrets 添加 `LONGCAT_API_KEY`、`FEISHU_WEBHOOK` 或自建应用四件套(可选 `GH_PAT`,额度更高);
+2. 仓库 Settings → Secrets and variables → Actions。用自定义画像接口时，将 `PROFILE_API_BASE_URL` 和 `PROFILE_API_MODEL` 配到 Variables，将 `PROFILE_API_KEY` 配到 Secrets。使用 LongCat 时配置 `LONGCAT_API_KEY`。飞书通过 `FEISHU_WEBHOOK` 或自建应用四件套配置，GitHub 元数据可选 `GH_PAT`。
 3. Actions 每天 UTC 00:00(北京 08:00)运行:Job A `capture-and-persist`(抓取+画像+提交数据)→ Job B `notify`(回放快照+推送);通知失败时数据已保留,可手动重跑 Job B。
+4. 切换画像接口后，可在 `daily-trending` 的手动运行选项勾选 `profile_check_only`。该模式使用同一组 Variables 和 Secret 生成一条画像并校验结果。
 
 ## 已知限制
 

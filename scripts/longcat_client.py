@@ -1,6 +1,4 @@
-"""LongCat API 客户端:读 README + 元数据 → 项目画像 JSON。
-
-模型:LongCat-2.5-Preview(美团 LongCat,OpenAI 兼容端点)。
+"""OpenAI 兼容画像客户端:读 README + 元数据 → 项目画像 JSON。
 输出字段(与 profiles 表一致):
   one_liner / purpose / boundaries / tech_highlights / maturity
 
@@ -18,9 +16,9 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from config import LONGCAT_API_KEY, LONGCAT_MODEL
+from config import PROFILE_API_BASE_URL, PROFILE_API_KEY, PROFILE_API_MODEL
 
-API_URL = "https://api.longcat.chat/openai/v1/chat/completions"
+API_URL = f"{PROFILE_API_BASE_URL}/chat/completions"
 
 PROFILE_FIELDS = ["one_liner", "purpose", "boundaries", "tech_highlights", "maturity"]
 PROFILE_SCHEMA_VERSION = 2
@@ -32,7 +30,7 @@ FIELD_MAX = {  # 与提示词口径一致的超长保护
 
 
 def profile_input_hash(full_name: str, meta: dict, readme: str,
-                       model: str = LONGCAT_MODEL) -> str:
+                       model: str = PROFILE_API_MODEL) -> str:
     """对模型实际可见输入做内容寻址，用于避免相同输入重复计费。"""
     payload = {
         "user_content": _user_content(full_name, meta, readme),
@@ -87,25 +85,24 @@ def _user_content(full_name: str, meta: dict, readme: str) -> str:
 
 def profile_repo(full_name: str, meta: dict, readme: str, timeout: int = 90) -> dict | None:
     """README 作为不可信数据，由共享输入构造器以 README 节选结束 标记定界。"""
-    if not LONGCAT_API_KEY:
+    if not PROFILE_API_KEY or not PROFILE_API_MODEL:
         return None
     user_content = _user_content(full_name, meta, readme)
     payload = {
-        "model": LONGCAT_MODEL,
+        "model": PROFILE_API_MODEL,
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": user_content},
         ],
         "temperature": 0.3,
         "max_tokens": 2048,
-        # LongCat-2.5 为思考型模型:思维链在 reasoning_content 单独返回,
-        # 不占用 content;OpenAI 兼容端点无 GLM 的 thinking 开关参数。
     }
     for attempt in range(1, 4):
         try:
             r = requests.post(
                 API_URL, json=payload, timeout=timeout,
-                headers={"Authorization": f"Bearer {LONGCAT_API_KEY}"},
+                headers={"Authorization": f"Bearer {PROFILE_API_KEY}"},
+                allow_redirects=False,
             )
             if r.status_code == 200:
                 text = _response_content(r.json())
@@ -113,11 +110,12 @@ def profile_repo(full_name: str, meta: dict, readme: str, timeout: int = 90) -> 
                 if parsed is not None:
                     return parsed
                 # 200 但空内容/解析失败/字段非法:同样进入重试(review T16)
-                print(f"  [longcat] {full_name} 空内容/解析失败/字段非法, raw head: {repr((text or '')[:120])}, attempt {attempt}")
+                print(f"  [profile-api] {full_name} 空内容/解析失败/字段非法, attempt {attempt}")
             else:
-                print(f"  [longcat] {full_name} HTTP {r.status_code}: {r.text[:160]}, attempt {attempt}")
+                detail = r.text.replace(PROFILE_API_KEY, "[REDACTED]")[:160]
+                print(f"  [profile-api] {full_name} HTTP {r.status_code}: {detail}, attempt {attempt}")
         except (requests.RequestException, KeyError, json.JSONDecodeError) as e:
-            print(f"  [longcat] {full_name} error: {e}, attempt {attempt}")
+            print(f"  [profile-api] {full_name} {type(e).__name__}, attempt {attempt}")
         time.sleep(4 * attempt)
     return None
 

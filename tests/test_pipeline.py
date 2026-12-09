@@ -50,8 +50,8 @@ def test_profile_batch_writes_profiles_table(sandbox, monkeypatch, capsys):
     import scripts.profile_batch as pb
     monkeypatch.setattr(pb, "README_DIR", sandbox["readmes"])
     monkeypatch.setattr(pb, "PROFILE_DIR", sandbox["profiles"])
-    monkeypatch.setattr(pb, "LONGCAT_API_KEY", "k")
-    monkeypatch.setattr(pb.longcat_client, "LONGCAT_API_KEY", "k")
+    monkeypatch.setattr(pb, "PROFILE_API_KEY", "k")
+    monkeypatch.setattr(pb.longcat_client, "PROFILE_API_KEY", "k")
 
     calls = []
     def fake_profile(name, meta, readme):
@@ -85,8 +85,8 @@ def test_profile_batch_does_not_starve_on_no_readme(sandbox, monkeypatch, capsys
     import scripts.profile_batch as pb
     monkeypatch.setattr(pb, "README_DIR", sandbox["readmes"])
     monkeypatch.setattr(pb, "PROFILE_DIR", sandbox["profiles"])
-    monkeypatch.setattr(pb, "LONGCAT_API_KEY", "k")
-    monkeypatch.setattr(pb.longcat_client, "LONGCAT_API_KEY", "k")
+    monkeypatch.setattr(pb, "PROFILE_API_KEY", "k")
+    monkeypatch.setattr(pb.longcat_client, "PROFILE_API_KEY", "k")
     monkeypatch.setattr(pb.longcat_client, "profile_repo",
                         lambda *a, **k: {"one_liner": "x", "purpose": "y", "boundaries": "z",
                                          "tech_highlights": "w", "maturity": "v"})

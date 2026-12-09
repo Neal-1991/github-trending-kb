@@ -16,8 +16,16 @@ DB_PATH = DATA_DIR / "trending.db"
 
 # 密钥(均可为空:缺失时对应功能降级并给出明确提示)
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
-LONGCAT_API_KEY = os.getenv("LONGCAT_API_KEY", "")
-LONGCAT_MODEL = os.getenv("LONGCAT_MODEL", "LongCat-2.5-Preview")
+PROFILE_API_BASE_URL = os.getenv("PROFILE_API_BASE_URL", "").strip().rstrip("/")
+if PROFILE_API_BASE_URL:
+    PROFILE_API_KEY = os.getenv("PROFILE_API_KEY", "")
+    PROFILE_API_MODEL = os.getenv("PROFILE_API_MODEL", "").strip()
+    PROFILE_API_SOURCE = "openai-compatible-api"
+else:
+    PROFILE_API_BASE_URL = "https://api.longcat.chat/openai/v1"
+    PROFILE_API_KEY = os.getenv("LONGCAT_API_KEY", "")
+    PROFILE_API_MODEL = os.getenv("LONGCAT_MODEL", "LongCat-2.5-Preview")
+    PROFILE_API_SOURCE = "longcat-api"
 FEISHU_WEBHOOK = os.getenv("FEISHU_WEBHOOK", "")
 # 飞书自建应用(可发私聊;与群 webhook 二选一,webhook 优先)
 FEISHU_APP_ID = os.getenv("FEISHU_APP_ID", "")

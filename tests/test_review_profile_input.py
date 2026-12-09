@@ -34,7 +34,8 @@ def test_request_uses_same_normalized_input(monkeypatch):
         captured.append(kwargs["json"])
         return Response()
 
-    monkeypatch.setattr(longcat_client, "LONGCAT_API_KEY", "offline")
+    monkeypatch.setattr(longcat_client, "PROFILE_API_KEY", "offline")
+    monkeypatch.setattr(longcat_client, "PROFILE_API_MODEL", "test-model")
     monkeypatch.setattr(longcat_client.requests, "post", post)
     meta = {"topics": '["ai", "tools"]'}
     assert longcat_client.profile_repo("x", meta, "a" * 6000 + "TRUNCATED") == valid
@@ -62,7 +63,8 @@ def test_malformed_success_retries_without_crashing(monkeypatch, body):
         calls.append(1)
         return Response()
 
-    monkeypatch.setattr(longcat_client, "LONGCAT_API_KEY", "offline")
+    monkeypatch.setattr(longcat_client, "PROFILE_API_KEY", "offline")
+    monkeypatch.setattr(longcat_client, "PROFILE_API_MODEL", "test-model")
     monkeypatch.setattr(longcat_client.requests, "post", post)
     monkeypatch.setattr(longcat_client.time, "sleep", lambda _: None)
     assert longcat_client.profile_repo("x", {}, "readme") is None

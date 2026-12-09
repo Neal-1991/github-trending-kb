@@ -3,7 +3,12 @@ name: daily-trending
 on:
   schedule:
     - cron: "0 0 * * *" # UTC 00:00 = 北京时间 08:00
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      profile_check_only:
+        description: "只验证画像接口，不写数据或发送通知"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,20 +40,45 @@ jobs:
           python -m pytest -p no:cacheprovider
           python -m ruff check .
 
-      - name: Capture snapshot, profile and rebuild DB
+      - name: Capture snapshot, profile and rebuild DB or check profile API
         id: job
         env:
           # 优先用 PAT(额度更高),否则回退 Actions 内置 token
           GITHUB_TOKEN: ${{ secrets.GH_PAT || github.token }}
+          PROFILE_API_BASE_URL: ${{ vars.PROFILE_API_BASE_URL }}
+          PROFILE_API_MODEL: ${{ vars.PROFILE_API_MODEL }}
+          PROFILE_API_KEY: ${{ secrets.PROFILE_API_KEY }}
           LONGCAT_API_KEY: ${{ secrets.LONGCAT_API_KEY }}
           LONGCAT_MODEL: ${{ vars.LONGCAT_MODEL || 'LongCat-2.5-Preview' }}
+          PROFILE_CHECK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.profile_check_only }}
         run: |
+          if [ "$PROFILE_CHECK_ONLY" = "true" ]; then
+            python - <<'PY'
+          import os
+          from pathlib import Path
+
+          from config import PROFILE_API_KEY, PROFILE_API_MODEL, PROFILE_API_SOURCE
+          from scripts.longcat_client import profile_repo
+
+          if PROFILE_API_SOURCE != "openai-compatible-api" or not PROFILE_API_KEY or not PROFILE_API_MODEL:
+              raise SystemExit("自定义画像接口缺少 Base URL、模型或密钥")
+          profile = profile_repo(
+              os.environ["GITHUB_REPOSITORY"], {"language": "Python"},
+              Path("README.md").read_text(encoding="utf-8"), timeout=30,
+          )
+          if profile is None:
+              raise SystemExit("画像接口未返回通过校验的结果")
+          print(f"Profile API check passed: model={PROFILE_API_MODEL}, fields={len(profile)}")
+          PY
+            exit
+          fi
           capture_date=$(python -c 'from scripts.daily_job import today_bj; print(today_bj())')
           python scripts/daily_job.py --capture-only --date "$capture_date"
           python scripts/audit_data.py
           echo "date=$capture_date" >> "$GITHUB_OUTPUT"
 
       - name: Commit data
+        if: ${{ !inputs.profile_check_only }}
         run: |
           git config user.name "trending-kb-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -66,7 +96,7 @@ jobs:
           fi
 
       - name: Alert capture failure to Feishu
-        if: failure()
+        if: ${{ failure() && !inputs.profile_check_only }}
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
@@ -99,6 +129,7 @@ jobs:
   # Job B: 从 canonical 快照回放并通知。不重新抓取;失败时 Job A 的数据已保留。
   notify:
     needs: capture-and-persist
+    if: ${{ !inputs.profile_check_only }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

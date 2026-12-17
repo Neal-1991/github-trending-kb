@@ -1,9 +1,9 @@
 {
   "WebKit/WebKit": {
     "status": "no_readme",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-09-18",
-    "retry_at": "2026-12-17"
+    "retry_at": "2027-01-16"
   },
   "homarr-labs/homarr": {
     "status": "no_readme",

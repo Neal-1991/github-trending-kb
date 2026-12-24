@@ -22,5 +22,101 @@
     "attempts": 1,
     "queued_at": "2026-12-09",
     "retry_at": "2027-01-08"
+  },
+  "apache/kafka": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "golang/go": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "dmlc/xgboost": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "electron/electron": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "gohugoio/hugo": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "mongodb/mongo": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "keycloak/keycloak": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "evanw/esbuild": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "streamlit/streamlit": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "Lightning-AI/pytorch-lightning": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "deepspeedai/DeepSpeed": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "outline/outline": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "vercel-labs/zerolang": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "jestjs/jest": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "vectordotdev/vector": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
+  },
+  "clap-rs/clap": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-24",
+    "retry_at": "2026-12-25"
   }
 }

@@ -25,98 +25,170 @@
   },
   "apache/kafka": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "golang/go": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "dmlc/xgboost": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "electron/electron": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "gohugoio/hugo": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "mongodb/mongo": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "keycloak/keycloak": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "evanw/esbuild": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "streamlit/streamlit": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "Lightning-AI/pytorch-lightning": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "deepspeedai/DeepSpeed": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "outline/outline": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "vercel-labs/zerolang": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "jestjs/jest": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "vectordotdev/vector": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
   },
   "clap-rs/clap": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-25"
+    "retry_at": "2026-12-26"
+  },
+  "google-gemini/demolab": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "x119/OpenIHU": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "confident-ai/deepeval": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "better-auth/better-auth": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "elvisc06/antigravity-context-viewer": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "jazzenchen/agent-hud-open": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "opengeos/RustGIS": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "RamazanKara/nightjar": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "mozilla/sccache": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
+  },
+  "daijro/honeydew": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-25",
+    "retry_at": "2026-12-26"
   }
 }

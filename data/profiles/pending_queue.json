@@ -25,170 +25,290 @@
   },
   "apache/kafka": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "golang/go": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "dmlc/xgboost": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "electron/electron": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "gohugoio/hugo": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "mongodb/mongo": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "keycloak/keycloak": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "evanw/esbuild": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "streamlit/streamlit": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "Lightning-AI/pytorch-lightning": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "deepspeedai/DeepSpeed": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "outline/outline": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "vercel-labs/zerolang": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "jestjs/jest": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "vectordotdev/vector": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "clap-rs/clap": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "google-gemini/demolab": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "x119/OpenIHU": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "confident-ai/deepeval": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "better-auth/better-auth": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "RxinnotRstar/Rxinns-video-museum": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "elvisc06/antigravity-context-viewer": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "jazzenchen/agent-hud-open": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "opengeos/RustGIS": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "RamazanKara/nightjar": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "mozilla/sccache": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
   },
   "daijro/honeydew": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-26"
+    "retry_at": "2026-12-27"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "armanlife/arman-vpn-client": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "googlecolab/google-colab-cli": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "scipy/scipy": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "nv-tlabs/kimodo": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "sergebulaev/linkedin-skills": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "apple-aiml-research/ml-sharp": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "future-agi/future-agi": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "TanStack/table": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "agegr/pi-web": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "BabylonJS/Babylon.js": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "clauderic/dnd-kit": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "storytold/craft-libs": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "zalify/offdesk": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "zerodha/kite-cli": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "SenseiIssei/Caruspex": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
+  },
+  "thisnick/agent-wechat": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-26",
+    "retry_at": "2026-12-27"
   }
 }

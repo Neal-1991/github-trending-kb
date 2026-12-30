@@ -7,9 +7,9 @@
   },
   "homarr-labs/homarr": {
     "status": "no_readme",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-10-01",
-    "retry_at": "2026-12-30"
+    "retry_at": "2027-01-29"
   },
   "claration/impactor": {
     "status": "no_readme",
@@ -25,399 +25,399 @@
   },
   "apache/kafka": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "golang/go": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "dmlc/xgboost": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "electron/electron": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "gohugoio/hugo": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "mongodb/mongo": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "keycloak/keycloak": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "evanw/esbuild": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "streamlit/streamlit": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "Lightning-AI/pytorch-lightning": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "deepspeedai/DeepSpeed": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "outline/outline": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "vercel-labs/zerolang": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "jestjs/jest": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "vectordotdev/vector": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "clap-rs/clap": {
     "status": "retry",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-24",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "google-gemini/demolab": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "x119/OpenIHU": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "confident-ai/deepeval": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "better-auth/better-auth": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "RxinnotRstar/Rxinns-video-museum": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "elvisc06/antigravity-context-viewer": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "jazzenchen/agent-hud-open": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "opengeos/RustGIS": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "RamazanKara/nightjar": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "mozilla/sccache": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "daijro/honeydew": {
     "status": "retry",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-25",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "ccch1mneyyy/dsh-Go": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "Gamer92000/echo-dot-assist": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "ccch1mneyyy/dsh-TUI": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "armanlife/arman-vpn-client": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "googlecolab/google-colab-cli": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "scipy/scipy": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "nv-tlabs/kimodo": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "sergebulaev/linkedin-skills": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "apple-aiml-research/ml-sharp": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "future-agi/future-agi": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "TanStack/table": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "agegr/pi-web": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "BabylonJS/Babylon.js": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "clauderic/dnd-kit": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "lemomo-ai/lemo-opuscar": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "storytold/craft-libs": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "zalify/offdesk": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "zerodha/kite-cli": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "SenseiIssei/Caruspex": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "thisnick/agent-wechat": {
     "status": "retry",
-    "attempts": 4,
+    "attempts": 5,
     "queued_at": "2026-12-26",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "google/or-tools": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "mattprusak/autoresearch-genealogy": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "UKGovernmentBEIS/inspect_ai": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "dgunning/edgartools": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "googlecolab/colab-mcp": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "yushui2022/Moltskin-Browser": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "gptme/gptme": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "frappe/lms": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "reactive-resume/reactive-resume": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "MyLuxy/overdrive": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "storytold/lightcraft": {
     "status": "retry",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-27",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "HeyPuter/everything": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "lusor-ai/lusor": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "NVIDIA/warp": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "goldmansachs/gs-quant": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "anhao/ai-pose-gallery-zh": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "WhiskeySockets/Baileys": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "typeorm/typeorm": {
     "status": "retry",
@@ -439,33 +439,33 @@
   },
   "electerm/electerm": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "preactjs/preact": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-29"
+    "retry_at": "2026-12-31"
   },
   "hexgrad/kokoro": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-29"
+    "retry_at": "2026-12-31"
   },
   "DerpcatMusic/KONTRA": {
     "status": "retry",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "influxdata/influxdb": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-28",
-    "retry_at": "2026-12-29"
+    "retry_at": "2026-12-31"
   },
   "Companion-Inc/feynman": {
     "status": "retry",
@@ -499,9 +499,9 @@
   },
   "DaxPerera/after-effects-mcp": {
     "status": "retry",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-29",
-    "retry_at": "2026-12-30"
+    "retry_at": "2026-12-31"
   },
   "sugarlabs/musicblocks": {
     "status": "retry",
@@ -538,5 +538,47 @@
     "attempts": 1,
     "queued_at": "2026-12-29",
     "retry_at": "2026-12-30"
+  },
+  "shinyobjectz/raea": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "MatthewPDingle/GTOpen": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "codeforreal1/compressO": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "kingcharleslzy-ai/dsh-purge": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "liabru/matter-js": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
+  },
+  "herdrdev/herdr-app": {
+    "status": "retry",
+    "attempts": 1,
+    "queued_at": "2026-12-30",
+    "retry_at": "2026-12-31"
   }
 }
